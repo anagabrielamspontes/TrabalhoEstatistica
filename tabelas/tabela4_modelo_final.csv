@@ -1,0 +1,5 @@
+,Estimativa,Erro Padrão,Valor t,Pr(>|t|)
+Intercept,82.5317,0.5968,138.2991,0.0
+umidade,-0.1516,0.0445,-3.4043,0.0007
+defeitos_cat2,-0.1326,0.0157,-8.4621,0.0
+altitude,0.1304,0.0215,6.0594,0.0
